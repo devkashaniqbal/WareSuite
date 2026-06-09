@@ -232,7 +232,7 @@ export default function LedgerPage() {
               />
               <Tooltip
                 contentStyle={{ fontSize: 12, border: "1px solid #E2E8F0", borderRadius: 8, boxShadow: "0 4px 16px rgba(0,0,0,0.08)" }}
-                formatter={(v: number) => [`PKR ${(v / 1000).toFixed(0)}K`, undefined]}
+                formatter={(v) => [`PKR ${(Number(v) / 1000).toFixed(0)}K`, undefined] as [string, undefined]}
               />
               <Legend wrapperStyle={{ fontSize: 12, paddingTop: 12 }} />
               <Bar dataKey="Revenue"       fill="#BFDBFE" radius={[2, 2, 0, 0]} stackId="a" />
